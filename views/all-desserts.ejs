@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Desserts</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <h1>Explore our Desserts!</h1>
+    <hr>
+    <form action="/desserts/new" method="get">
+        <button>Create A New Dessert</button>
+    </form>
+    <br><br>
+    <% allDesserts.forEach((oneDessert)=>{ %>
+        <h3> <%= oneDessert.dessert %> </h3>
+        <img src="<%= oneDessert.image %>" alt="Pic of Dessert">
+        <p> <%= oneDessert.description %> </p>
+        <% if (oneDessert.isAvailable) { %>
+            <p><b>Availability:</b> Available</p>
+        <% } else { %>
+            <p><b>Availability:</b> Not Available</p>
+        <% } %>
+        <a href="/desserts/<%=oneDessert._id%>">View Details</a>
+        <br><br>
+    <% }) %>
+
+</body>
+
+</html>

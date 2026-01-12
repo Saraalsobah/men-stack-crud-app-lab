@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Dessert</title>
+    <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+    <h1>Update <%= oneDessert.dessert%></h1>
+    <form action="/desserts/<%=oneDessert._id%>/edit" method="post" class="update">
+        
+        <label for="dessert">Dessert Name:</label>
+        <input value="<%= oneDessert.dessert %>" name="dessert" id="dessert" type="text">
+        <br>
+        <label for="description">Dessert Description:</label>
+        <input value="<%= oneDessert.description %>" name="description" id="description" type="text">
+        <br>
+        <label for="isAvailable">Is it isAvailable: </label>
+        <input <% if(oneDessert.isAvailable) {%> checked <% } %> name="isAvailable" id="isAvailable" type="checkbox">
+        <br>
+        <label for="image">Image URL:</label>
+        <input value="<%= oneDessert.image %>"name="image" id="image" type="text">
+        <br>
+        <button >Update Dessert</button>
+    </form>
+    <a href="/desserts"> Back to All Desserts</a>
+
+</body>
+</html>

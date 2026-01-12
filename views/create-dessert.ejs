@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add A New Dessert</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Add A New Dessert</h1>
+    <form action="/desserts" method="post" class="create" >
+        
+        <label for="dessert">Dessert Name:</label>
+        <input name="dessert" id="dessert" type="text">
+        <br>
+        <label for="description">Dessert Description:</label>
+        <input name="description" id="description" type="text">
+        <br>
+        <label for="isAvailable">Is it isAvailable: </label>
+        <input name="isAvailable" id="isAvailable" type="checkbox">
+        <br>
+        <label for="image">Image URL:</label>
+        <input name="image" id="image" type="text">
+        <br>
+        <button >Create Dessert</button>
+    </form>
+</body>
+</html>

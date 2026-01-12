@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desserts Details</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1><%= oneDessert.dessert %></h1>
+    <img src="<%= oneDessert.image %>" alt="Pic of Dessert">
+    <p> <%= oneDessert.description %> </p>
+    <% if (oneDessert.isAvailable) { %>
+        <p><b>Availability:</b> Available</p>
+    <% } else { %>
+        <p><b>Availability:</b> Not Available</p>
+    <% } %>
+
+    <form action="/desserts/<%= oneDessert._id %>/edit" method="get">
+        <button>Update Dessert</button>
+    </form>
+    
+    <form action="/desserts/delete/<%= oneDessert._id %>" method="post">
+        <button>Delete Dessert</button>
+    </form>
+
+    <a href="/desserts"> Back to All Desserts</a>
+
+</body>
+</html>
